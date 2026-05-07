@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cgpa-calculator
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn main:app
