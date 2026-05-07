@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: cgpa-calculator
+    name: currency-converter
     runtime: python
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn main:app
+    startCommand: gunicorn app:app
